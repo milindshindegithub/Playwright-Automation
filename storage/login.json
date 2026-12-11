@@ -1,0 +1,87 @@
+{
+  "cookies": [
+    {
+      "name": "__cf_bm",
+      "value": "5MpzFwVHJusb8W80yJ4MuGdwxiMlNRFrjQG.cZbM2h8-1785554144.6595294-1.0.1.1-hzOqGmG8T6tJU.uSvGxjUETUXqp33TzcaKQSU15oiw0BuDLqOQN.05o6X3XrPeYIWMxAczEsyK.PRRm70bW8gkEzg0cAHcLvK9p9xr.MOL9V2CZt.LHRwYJRD9sk4V0o",
+      "domain": ".onesignal.com",
+      "path": "/",
+      "expires": 1785555944.417986,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "g_state",
+      "value": "{\"i_l\":0,\"i_ll\":1785554145218,\"i_b\":\"U5p15uy4uUOXQoasSYxgkKXSkKHZWuUKnGaNNEpaNAc\",\"i_e\":{\"enable_itp_optimization\":24},\"i_et\":1785554145218}",
+      "domain": "ui.freecrm.com",
+      "path": "/",
+      "expires": 1801106145,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "token",
+      "value": "63a58db670798eeec95f394c5b01cc8248700470",
+      "domain": "ui.freecrm.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "NID",
+      "value": "533=J3r-7T1kkY-mEKhd7tJXuZmtutMUxDsnhNl7xZxc-znD0FkV5w6_brW5bsdLQ4cWBGBepqDYw5HDWNRs6mk75OQNH6VnrJkCqc4j6-JJbXDzx1MxFlB5_xC6wmLgZjA7JLaL53wDCWzPuRV4mRYJpE9bjQAVHCUtB5X6WKvN9ByB5OH0q4G1HNFb8w3TfqXWJy2pA1w",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1801365347.34628,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://ui.freecrm.com",
+      "localStorage": [
+        {
+          "name": "ZD-suid",
+          "value": "{\"id\":\"9186a8fd81bb4f23a016229cff0c47f5\",\"expiry\":1785555045430,\"tabs\":{\"count\":1,\"expiry\":0}}"
+        },
+        {
+          "name": "isPushNotificationsEnabled",
+          "value": "false"
+        },
+        {
+          "name": "token",
+          "value": "63a58db670798eeec95f394c5b01cc8248700470"
+        },
+        {
+          "name": "api_url",
+          "value": "https://api.freecrm.com/api/1/"
+        },
+        {
+          "name": "isOptedOut",
+          "value": "false"
+        },
+        {
+          "name": "os_pageViews",
+          "value": "1"
+        },
+        {
+          "name": "ZD-buid",
+          "value": "f601bb9b0e1a4b42a824ef63b8ca5ee2"
+        },
+        {
+          "name": "650e1060345743d961bcbae6.clientId",
+          "value": "f601bb9b0e1a4b42a824ef63b8ca5ee2"
+        },
+        {
+          "name": "version",
+          "value": "1.1.40"
+        }
+      ]
+    }
+  ]
+}
